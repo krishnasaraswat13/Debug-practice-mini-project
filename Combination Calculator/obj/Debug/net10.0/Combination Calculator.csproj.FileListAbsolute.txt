@@ -1,0 +1,14 @@
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\bin\Debug\net10.0\Combination Calculator.exe
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\bin\Debug\net10.0\Combination Calculator.deps.json
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\bin\Debug\net10.0\Combination Calculator.runtimeconfig.json
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\bin\Debug\net10.0\Combination Calculator.dll
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\bin\Debug\net10.0\Combination Calculator.pdb
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.GeneratedMSBuildEditorConfig.editorconfig
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.AssemblyInfoInputs.cache
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.AssemblyInfo.cs
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.csproj.CoreCompileInputs.cache
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.dll
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\refint\Combination Calculator.dll
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.pdb
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\Combination Calculator.genruntimeconfig.cache
+I:\C# Practice\Debug Practice\Combination Calculator\Combination Calculator\obj\Debug\net10.0\ref\Combination Calculator.dll
